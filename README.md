@@ -11,7 +11,8 @@
 人生信条：没有优化不了的 latency，只有赶不完的 deadline。
 
 I'm Yiwen (Eavan) Chen, a grad student in NYC who spends a suspicious amount of time staring at GPU profilers.
-My goal is simple: make models run faster, cost less, and maybe one day improve themselves.
+
+I make models faster and cheaper, so someday they can improve themselves and I can finally take a nap.
 
 ---
 
@@ -25,6 +26,6 @@ My goal is simple: make models run faster, cost less, and maybe one day improve 
 
 ⚡ Writing [CUDA kernels](https://github.com/Eavan0410/cuda-kernels) & optimizing LLM serving
 
-📈 Exploring the intersection of quant and AI systems
+📈 Curious about where quant meets AI systems
 
 🏫 Previously: B.Eng. in Information Engineering @ Shanghai University
