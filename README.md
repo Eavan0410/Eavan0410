@@ -1,22 +1,21 @@
-# "Make the GPU go brrr — then make it go brrr cheaper."
+## Hi there, Eavan here 🗽
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Eavan%20Chen-0A66C2?logo=linkedin&labelColor=555)](https://www.linkedin.com/in/eavan-chen)
 [![Email](https://img.shields.io/badge/Email-eavanchen410%40gmail.com-D14836?logo=gmail&logoColor=white&labelColor=555)](mailto:eavanchen410@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Eavan0410-181717?logo=github&labelColor=555)](https://github.com/Eavan0410)
 
-陈怡文，女，出没于纽约晨边高地
+我是陈怡文，从黄浦江边搬到了哈德逊河边，继续和 GPU 过不去。
 
-白天在哥大读 AI，晚上和 CUDA kernel 互相折磨
+日常是盯着 profiler 发呆，然后把 kernel 改到第 N 版。
 
-相信 latency 都能优化，只有 deadline 不行
+人生信条：没有优化不了的 latency，只有赶不完的 deadline。
 
-Yiwen (Eavan) Chen, currently roaming Morningside Heights, NYC —
-an AI student by day, negotiating with CUDA kernels by night.
-Firm believer that every latency can be optimized, except deadlines.
+I'm Yiwen (Eavan) Chen, a grad student in NYC who spends a suspicious amount of time staring at GPU profilers.
+My goal is simple: make models run faster, cost less, and maybe one day improve themselves.
 
 ---
 
-### 👋 The serious version
+### 📌 Quick facts
 
 🎓 M.S. in Artificial Intelligence @ Columbia University
 
