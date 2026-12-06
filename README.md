@@ -1,16 +1,17 @@
-## Hi there 👋
+# 👋 Hi, I'm Yiwen (Eavan) Chen
 
-<!--
-**Eavan0410/Eavan0410** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Eavan%20Chen-0A66C2?logo=linkedin&labelColor=555)](https://www.linkedin.com/in/eavan-chen)
+[![Email](https://img.shields.io/badge/Email-eavanchen410%40gmail.com-D14836?logo=gmail&logoColor=white&labelColor=555)](mailto:eavanchen410@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Eavan0410-181717?logo=github&labelColor=555)](https://github.com/Eavan0410)
 
-Here are some ideas to get you started:
+🎓 M.S. in Artificial Intelligence @ Columbia University
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🧠 Interested in AI Infra = {LLM Inference, RL Infra}
+
+🔁 Exploring infra for Recursive Self-Improvement (RSI) — AI systems that help improve AI
+
+⚡ Writing [CUDA kernels](https://github.com/Eavan0410/cuda-kernels) & optimizing LLM serving
+
+📈 Exploring the intersection of quant and AI systems
+
+🏫 Previously: B.Eng. in Information Engineering @ Shanghai University
